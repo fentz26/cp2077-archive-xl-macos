@@ -16,6 +16,7 @@
 #if defined(_WIN32) || defined(_WIN64)
 #include "Support/MinHook/MinHookProvider.hpp"
 #else
+#include "App/Patches/AnimFeatureGuardPatch.hpp"
 #include "Support/macOS/ArchiveXLAddressResolver.hpp"
 #include "Support/macOS/MacOSHookingProvider.hpp"
 #endif
@@ -90,6 +91,9 @@ App::Application::Application(void* aHandle, const RED4ext::v1::Sdk* aSdk)
     Register<App::ExtensionService>(Env::BundleDir());
     Register<App::EntitySpawnerPatch>();
     Register<App::WorldWidgetLimitPatch>();
+#ifdef __APPLE__
+    Register<App::AnimFeatureGuardPatch>();
+#endif
 }
 
 void App::Application::OnStarting()

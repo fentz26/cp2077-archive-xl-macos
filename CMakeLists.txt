@@ -130,6 +130,7 @@ set(ARCHIVEXL_SOURCES
     src/App/Extensions/Transmog/Extension.cpp
     src/App/Extensions/WorldStreaming/Config.cpp
     src/App/Extensions/WorldStreaming/Extension.cpp
+    src/App/Patches/AnimFeatureGuardPatch.cpp
     src/App/Patches/EntitySpawnerPatch.cpp
     src/App/Patches/WorldWidgetLimitPatch.cpp
     src/App/Shared/ResourcePathRegistry.cpp

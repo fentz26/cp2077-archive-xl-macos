@@ -8,6 +8,8 @@ constexpr uint32_t AISpotPersistentDataArray_Reserve = 3842971216;
 constexpr uint32_t AIWorkspotManager_RegisterSpots = 2515346652;
 
 constexpr uint32_t AnimatedComponent_InitializeAnimations = 2855474741;
+// macOS only (no Windows Address Library ID): FNV1a32("AnimGraphInstance_ApplyFeature").
+constexpr uint32_t AnimGraphInstance_ApplyFeature = 3709176162;
 
 constexpr uint32_t AppearanceChanger_ComputePlayerGarment = 3243419919;
 constexpr uint32_t AppearanceChanger_GetBaseMeshOffset = 4219677283;
